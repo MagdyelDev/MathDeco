@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>MathDeco — Prática de matemática</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="MathDeco, início">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>MathDeco</span>
+      </a>
+      <div class="header-note">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Seu treino continua enquanto você quiser</span>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="intro">
+        <p class="eyebrow">MATEMÁTICA · TREINO INFINITO</p>
+        <h1>Aprenda uma questão de cada vez.</h1>
+        <p class="intro-copy">As 35 questões se misturam novamente quando você completar a rodada. Use “Ampliar imagem” para ler melhor o enunciado e as alternativas.</p>
+      </section>
+
+      <section class="practice-card" aria-labelledby="question-title">
+        <div class="practice-topline">
+          <div>
+            <p class="eyebrow">QUESTÃO ALEATÓRIA</p>
+            <h2 id="question-title">Preparando sua questão…</h2>
+          </div>
+          <div class="round-count" aria-live="polite">
+            <span class="round-icon" aria-hidden="true">↻</span>
+            <span id="round-label">Rodada 1 · Questão 1 de 35</span>
+          </div>
+        </div>
+
+        <div class="progress-track" role="progressbar" aria-label="Progresso da rodada" aria-valuemin="0" aria-valuemax="35" aria-valuenow="0">
+          <span id="progress-fill"></span>
+        </div>
+
+        <div class="practice-layout">
+          <section class="question-column" aria-label="Enunciado">
+            <div id="question-media" class="question-media" aria-live="polite"></div>
+          </section>
+
+          <aside class="answer-column" aria-label="Sua resposta">
+            <div class="answer-heading">
+              <span class="answer-heading-icon" aria-hidden="true">✳</span>
+              <div>
+                <h3>Sua resposta</h3>
+                <p id="answer-instructions">Escolha uma alternativa na imagem.</p>
+              </div>
+            </div>
+            <div id="answer-controls" class="answer-controls"></div>
+            <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+            <div class="action-row">
+              <button id="hint-button" class="button button-quiet" type="button">Mostrar dica / gabarito</button>
+              <button id="next-button" class="button button-primary" type="button" hidden>Próxima questão <span aria-hidden="true">→</span></button>
+            </div>
+            <p id="hint" class="hint" hidden></p>
+          </aside>
+        </div>
+
+        <footer class="practice-footer">
+          <span><strong id="answered-count">0</strong> respondidas</span>
+          <span class="footer-divider" aria-hidden="true"></span>
+          <span><strong id="correct-count">0</strong> corretas</span>
+          <span class="footer-spacer"></span>
+          <span class="footer-note">O gabarito só aparece quando você pedir uma dica.</span>
+        </footer>
+      </section>
+
+      <p class="page-footnote">Questões e imagens organizadas para estudo pessoal.</p>
+    </main>
+    <dialog id="image-dialog" class="image-dialog" aria-label="Imagem ampliada da questão">
+      <div class="image-dialog-layout">
+        <div class="image-dialog-toolbar">
+          <button id="close-image-dialog" class="button button-quiet" type="button">Fechar imagem</button>
+        </div>
+        <div id="image-dialog-content" class="image-dialog-content"></div>
+      </div>
+    </dialog>
+  </body>
+</html>
